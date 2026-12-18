@@ -1,0 +1,15 @@
+{
+  "routes": {
+    "fast": {
+      "model": "gpt-4.1-nano-2025-04-14",
+      "temperature": 0.4,
+      "top_p": 0.9
+    },
+    "balanced": {
+      "model": "gpt-4.1-2025-04-14"
+    },
+    "next_gen": {
+      "model": "gpt-5.4-nano"
+    }
+  }
+}
