@@ -5,14 +5,50 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "tunebreac"
 version = "0.1.0"
-description = "Find and migrate deprecated AI API models before they break in production."
+description = "Open-source CLI to audit dying OpenAI/Anthropic APIs, prepare Unsloth fine-tunes, and benchmark open-weight replacements."
+readme = "README.md"
 license = "Apache-2.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
+authors = [
+    { name = "tunebreac" },
+]
+keywords = [
+    "llm",
+    "openai",
+    "anthropic",
+    "deprecation",
+    "fine-tuning",
+    "unsloth",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 dependencies = [
     "typer>=0.12.0",
     "rich>=13.7.0",
     "httpx>=0.27.0",
 ]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/tune-breac/tunebreac"
+Repository = "https://github.com/tune-breac/tunebreac"
+Issues = "https://github.com/tune-breac/tunebreac/issues"
 
 [project.scripts]
 tunebreac = "tunebreac.cli:app"
