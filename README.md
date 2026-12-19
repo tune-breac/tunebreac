@@ -2,7 +2,10 @@
 
 Open-source CLI to audit dying OpenAI/Anthropic APIs, escape the OpenAI self-serve fine-tuning shutdown via Unsloth, and benchmark open-weight replacements before production breaks.
 
-<!-- Add terminal demo GIF here -->
+
+https://github.com/user-attachments/assets/d6d9bbbf-8284-4e8b-ae3e-d2787d80b64b
+
+
 
 ## Shutdown Countdown
 
